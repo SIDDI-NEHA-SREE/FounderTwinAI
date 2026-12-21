@@ -8,7 +8,7 @@ load_dotenv()
 st.set_page_config(page_title="FounderTwin AI", page_icon="🚀", layout="wide")
 
 SUPABASE_URL = os.getenv("SUPABASE_URL", "").strip()
-SUPABASE_KEY = os.getenv("SUPABASE_ANON_KEY", "").strip()
+SUPABASE_KEY = os.getenv("SUPABASE_KEY", "").strip()
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "").strip()
 supabase: Client | None = None
 if SUPABASE_URL and SUPABASE_KEY:
